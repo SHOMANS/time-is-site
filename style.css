@@ -131,6 +131,8 @@ footer {
   font-size: 15px;
 }
 footer a { margin-right: 16px; }
+footer .made-by { margin: 12px 0 0; }
+footer .made-by a { margin-right: 0; }
 
 @media (max-width: 480px) {
   main { padding-top: 32px; }
