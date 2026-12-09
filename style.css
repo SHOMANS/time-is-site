@@ -39,6 +39,7 @@ header { margin-bottom: 40px; }
   font-size: 19px;
 }
 .wordmark span { color: var(--meadow); }
+.app-icon { border-radius: 9px; image-rendering: pixelated; vertical-align: middle; margin: -4px 12px 0 0; }
 
 h1 {
   font-size: 40px;
